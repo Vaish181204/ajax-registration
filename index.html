@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Registration (AJAX & localStorage)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+</head>
+<body>
+  <h1>User Registration</h1>
+  <form id="regForm" novalidate>
+    <label>
+      Name: <input type="text" id="name" name="name" required minlength="2" />
+    </label><br/>
+    <label>
+      Email: <input type="email" id="email" name="email" required />
+    </label><br/>
+    <label>
+      Password: <input type="password" id="password" name="password" required minlength="6" />
+    </label><br/>
+    <button type="submit">Register</button>
+  </form>
+
+  <div id="message" aria-live="polite"></div>
+
+  <script src="submit.js"></script>
+</body>
+</html>
